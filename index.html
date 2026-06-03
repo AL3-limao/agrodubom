@@ -7,52 +7,33 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- HEADER -->
-    <header id="header" class="header">
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M12 2L12 22M12 2C10 4 8 6 8 9C8 12 10 13 12 13M12 2C14 4 16 6 16 9C16 12 14 13 12 13M12 13C10 15 8 17 8 20M12 13C14 15 16 17 16 20"/>
-                    </svg>
-                    <span class="logo-text">Engenharia da Floresta</span>
-                </div>
 
-                <!-- Desktop Menu -->
-                <nav class="nav-desktop">
-                    <button onclick="scrollToSection('hero')">Início</button>
-                    <button onclick="scrollToSection('silvicultura')">Silvicultura</button>
-                    <button onclick="scrollToSection('equilibrio')">Equilíbrio</button>
-                    <button onclick="scrollToSection('sustentabilidade')">Sustentabilidade</button>
-                    <button onclick="scrollToSection('inovacao')">Inovação</button>
-                </nav>
-
-                <!-- Mobile Menu Button -->
-                <button class="menu-btn" onclick="toggleMenu()">
-                    <svg id="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <line x1="3" y1="12" x2="21" y2="12"></line>
-                        <line x1="3" y1="6" x2="21" y2="6"></line>
-                        <line x1="3" y1="18" x2="21" y2="18"></line>
-                    </svg>
-                    <svg id="close-icon" style="display: none;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
-                    </svg>
-                </button>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-text">🌲 Engenharia da Floresta</span>
             </div>
 
-            <!-- Mobile Menu -->
+            <nav class="nav-desktop">
+                <a href="#hero">Início</a>
+                <a href="#silvicultura">Silvicultura</a>
+                <a href="#equilibrio">Equilíbrio</a>
+                <a href="#sustentabilidade">Sustentabilidade</a>
+                <a href="#inovacao">Inovação</a>
+            </nav>
+
+            <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menu">☰</button>
+
             <nav id="mobile-menu" class="nav-mobile">
-                <button onclick="scrollToSection('hero')">Início</button>
-                <button onclick="scrollToSection('silvicultura')">Silvicultura</button>
-                <button onclick="scrollToSection('equilibrio')">Equilíbrio</button>
-                <button onclick="scrollToSection('sustentabilidade')">Sustentabilidade</button>
-                <button onclick="scrollToSection('inovacao')">Inovação</button>
+                <a href="#hero">Início</a>
+                <a href="#silvicultura">Silvicultura</a>
+                <a href="#equilibrio">Equilíbrio</a>
+                <a href="#sustentabilidade">Sustentabilidade</a>
+                <a href="#inovacao">Inovação</a>
             </nav>
         </div>
     </header>
 
-    <!-- HERO SECTION -->
     <section id="hero" class="hero">
         <div class="hero-bg">
             <img src="https://images.unsplash.com/photo-1655071516490-1bd37e1e690e?w=1920&q=80" alt="Floresta sustentável">
@@ -62,28 +43,19 @@
         <div class="hero-content">
             <h1 class="hero-title">Engenharia da Floresta</h1>
             <h2 class="hero-subtitle">Futuro Sustentável</h2>
-            <p class="hero-text">
-                O equilíbrio perfeito entre produção e meio ambiente através da silvicultura responsável
-            </p>
+            <p class="hero-text">O equilíbrio perfeito entre produção e meio ambiente através da silvicultura responsável</p>
             
             <div class="hero-badges">
-                <div class="badge">🌲 Silvicultura</div>
-                <div class="badge">⚖️ Equilíbrio</div>
-                <div class="badge">🌱 Preservação</div>
-                <div class="badge">📈 Produção</div>
+                <span class="badge">🌲 Silvicultura</span>
+                <span class="badge">⚖️ Equilíbrio</span>
+                <span class="badge">🌱 Preservação</span>
+                <span class="badge">📈 Produção</span>
             </div>
 
-            <button onclick="scrollToSection('silvicultura')" class="hero-btn">
-                <span>Descubra Mais</span>
-                <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <line x1="12" y1="5" x2="12" y2="19"></line>
-                    <polyline points="19 12 12 19 5 12"></polyline>
-                </svg>
-            </button>
+            <a href="#silvicultura" class="hero-btn">Descubra Mais ↓</a>
         </div>
     </section>
 
-    <!-- SILVICULTURA SECTION -->
     <section id="silvicultura" class="silvicultura">
         <div class="container">
             <div class="section-header">
@@ -95,7 +67,6 @@
                 <div class="image-box">
                     <img src="https://images.unsplash.com/photo-1641941672934-9e33a79ec482?w=800&q=80" alt="Floresta sustentável">
                 </div>
-
                 <div class="text-content">
                     <h3>O que é Silvicultura?</h3>
                     <p>A silvicultura é a ciência dedicada ao cultivo e manejo de florestas plantadas. Ao contrário do desmatamento, ela promove o plantio de espécies como eucalipto e pinus em áreas específicas, garantindo a produção de madeira sem prejudicar as florestas nativas.</p>
@@ -107,28 +78,25 @@
             </div>
 
             <div class="cards-grid">
-                <div class="card" onmouseenter="activateCard(this)" onmouseleave="deactivateCard(this)">
+                <div class="card">
                     <div class="card-icon">🌲</div>
                     <h4>Reflorestamento</h4>
                     <p>Plantio planejado de árvores para recuperação de áreas degradadas e produção sustentável de madeira.</p>
                     <div class="card-stats">1.2 milhões de hectares reflorestados</div>
                 </div>
-
-                <div class="card" onmouseenter="activateCard(this)" onmouseleave="deactivateCard(this)">
+                <div class="card">
                     <div class="card-icon">🍃</div>
                     <h4>Captura de CO₂</h4>
                     <p>As florestas plantadas absorvem CO₂ da atmosfera, contribuindo para o combate às mudanças climáticas.</p>
                     <div class="card-stats">200 toneladas de CO₂/hectare</div>
                 </div>
-
-                <div class="card" onmouseenter="activateCard(this)" onmouseleave="deactivateCard(this)">
+                <div class="card">
                     <div class="card-icon">📈</div>
                     <h4>Economia Sustentável</h4>
                     <p>Geração de empregos e renda no campo através da produção florestal responsável.</p>
                     <div class="card-stats">3.8 milhões de empregos gerados</div>
                 </div>
-
-                <div class="card" onmouseenter="activateCard(this)" onmouseleave="deactivateCard(this)">
+                <div class="card">
                     <div class="card-icon">♻️</div>
                     <h4>Produção Renovável</h4>
                     <p>Cultivo de florestas para matéria-prima renovável, substituindo recursos não renováveis.</p>
@@ -138,7 +106,6 @@
         </div>
     </section>
 
-    <!-- EQUILIBRIO SECTION -->
     <section id="equilibrio" class="equilibrio">
         <div class="container">
             <div class="section-header">
@@ -152,20 +119,13 @@
                         <img src="https://images.unsplash.com/photo-1759674432525-75179744369c?w=800&q=80" alt="Equilíbrio natureza e produção">
                     </div>
                     <div class="float-badge">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M12 3L4 9V21H20V9L12 3Z"/>
-                            <path d="M12 3L4 9M12 3L20 9"/>
-                        </svg>
-                        <p>O equilíbrio perfeito entre desenvolvimento e conservação</p>
+                        <p>🏠 O equilíbrio perfeito entre desenvolvimento e conservação</p>
                     </div>
                 </div>
 
                 <div class="info-boxes">
                     <div class="info-box green">
-                        <div class="info-header">
-                            <div class="info-icon">🌲</div>
-                            <h3>Produção Sustentável</h3>
-                        </div>
+                        <h3>🌲 Produção Sustentável</h3>
                         <ul class="check-list">
                             <li>✓ Florestas plantadas fornecem 91% da madeira industrial do Brasil</li>
                             <li>✓ Ciclo sustentável de plantio, crescimento e colheita</li>
@@ -173,12 +133,8 @@
                             <li>✓ Matéria-prima renovável para diversos setores</li>
                         </ul>
                     </div>
-
                     <div class="info-box blue">
-                        <div class="info-header">
-                            <div class="info-icon">🍃</div>
-                            <h3>Preservação Ambiental</h3>
-                        </div>
+                        <h3>🍃 Preservação Ambiental</h3>
                         <ul class="check-list">
                             <li>✓ Proteção de áreas nativas e biodiversidade</li>
                             <li>✓ Captura e armazenamento de carbono da atmosfera</li>
@@ -215,54 +171,21 @@
 
             <div class="benefits-grid">
                 <div class="benefit-box orange">
-                    <div class="benefit-header">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="3" y="3" width="7" height="7"></rect>
-                            <rect x="14" y="3" width="7" height="7"></rect>
-                            <rect x="14" y="14" width="7" height="7"></rect>
-                            <rect x="3" y="14" width="7" height="7"></rect>
-                        </svg>
-                        <h4>Benefícios Econômicos</h4>
-                    </div>
-                    <div class="stat-item">
-                        <p class="stat-value">R$ 97 bilhões</p>
-                        <p class="stat-label">Contribuição anual para o PIB</p>
-                    </div>
-                    <div class="stat-item">
-                        <p class="stat-value">3,8 milhões</p>
-                        <p class="stat-label">Empregos diretos e indiretos</p>
-                    </div>
-                    <div class="stat-item">
-                        <p class="stat-value">9,9 milhões de hectares</p>
-                        <p class="stat-label">Área de florestas plantadas</p>
-                    </div>
+                    <h4>📊 Benefícios Econômicos</h4>
+                    <div class="stat-item"><strong>R$ 97 bilhões</strong> <p>Contribuição anual para o PIB</p></div>
+                    <div class="stat-item"><strong>3,8 milhões</strong> <p>Empregos diretos e indiretos</p></div>
+                    <div class="stat-item"><strong>9,9 milhões de hectares</strong> <p>Área de florestas plantadas</p></div>
                 </div>
-
                 <div class="benefit-box green">
-                    <div class="benefit-header">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M12 2L12 22M12 2C10 4 8 6 8 9C8 12 10 13 12 13M12 2C14 4 16 6 16 9C16 12 14 13 12 13"/>
-                        </svg>
-                        <h4>Benefícios Ambientais</h4>
-                    </div>
-                    <div class="stat-item">
-                        <p class="stat-value">1,7 bilhão de toneladas</p>
-                        <p class="stat-label">CO₂ equivalente estocado</p>
-                    </div>
-                    <div class="stat-item">
-                        <p class="stat-value">6,9 milhões de hectares</p>
-                        <p class="stat-label">Áreas de conservação preservadas</p>
-                    </div>
-                    <div class="stat-item">
-                        <p class="stat-value">Zero</p>
-                        <p class="stat-label">Desmatamento de florestas nativas</p>
-                    </div>
+                    <h4>🌱 Benefícios Ambientais</h4>
+                    <div class="stat-item"><strong>1,7 bilhão de toneladas</strong> <p>CO₂ equivalente estocado</p></div>
+                    <div class="stat-item"><strong>6,9 milhões de hectares</strong> <p>Áreas de conservação preservadas</p></div>
+                    <div class="stat-item"><strong>Zero</strong> <p>Desmatamento de florestas nativas</p></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SUSTENTABILIDADE SECTION -->
     <section id="sustentabilidade" class="sustentabilidade">
         <div class="container">
             <div class="section-header white">
@@ -276,14 +199,14 @@
                         <div class="pratica-icon blue">💧</div>
                         <div>
                             <h3>Gestão da Água</h3>
-                            <p>Sistemas de irrigação eficientes e proteção de nascentes nas áreas florestais</p>
+                            <p>Sistemas de irrigação eficientes e proteção de nascentes</p>
                         </div>
                     </div>
                     <div class="pratica-details" id="pratica-0">
                         <ul>
                             <li>✓ Redução de 30% no consumo de água</li>
                             <li>✓ Proteção de bacias hidrográficas</li>
-                            <li>✓ Recirculação de água nos processos industriais</li>
+                            <li>✓ Recirculação de água nos processos</li>
                         </ul>
                     </div>
                 </div>
@@ -293,14 +216,14 @@
                         <div class="pratica-icon green">🌬️</div>
                         <div>
                             <h3>Qualidade do Ar</h3>
-                            <p>Captura de CO₂ e produção de oxigênio através das florestas plantadas</p>
+                            <p>Captura de CO₂ e produção de oxigênio</p>
                         </div>
                     </div>
                     <div class="pratica-details" id="pratica-1">
                         <ul>
                             <li>✓ Absorção de milhões de toneladas de CO₂</li>
                             <li>✓ Produção contínua de oxigênio</li>
-                            <li>✓ Redução de emissões no processo produtivo</li>
+                            <li>✓ Redução de emissões no processo</li>
                         </ul>
                     </div>
                 </div>
@@ -310,7 +233,7 @@
                         <div class="pratica-icon yellow">☀️</div>
                         <div>
                             <h3>Energia Renovável</h3>
-                            <p>Uso de biomassa florestal e energia solar nas operações</p>
+                            <p>Uso de biomassa florestal e energia solar</p>
                         </div>
                     </div>
                     <div class="pratica-details" id="pratica-2">
@@ -343,82 +266,42 @@
             <div class="commitment-box">
                 <h3>Compromisso com o Futuro</h3>
                 <div class="commitment-stats">
-                    <div>
-                        <div class="big-stat">91%</div>
-                        <p>da madeira vem de florestas plantadas</p>
-                    </div>
-                    <div>
-                        <div class="big-stat">40%</div>
-                        <p>das áreas são preservação permanente</p>
-                    </div>
-                    <div>
-                        <div class="big-stat">Zero</div>
-                        <p>desmatamento de florestas nativas</p>
-                    </div>
+                    <div><div class="big-stat">91%</div><p>madeira de florestas plantadas</p></div>
+                    <div><div class="big-stat">40%</div><p>áreas de preservação permanente</p></div>
+                    <div><div class="big-stat">Zero</div><p>desmatamento de florestas nativas</p></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- INOVACAO SECTION -->
     <section id="inovacao" class="inovacao">
         <div class="container">
             <div class="section-header">
                 <h2>Inovação e Tecnologia</h2>
-                <p>O agronegócio brasileiro está na vanguarda tecnológica, utilizando inovações que aumentam a produtividade e reduzem o impacto ambiental</p>
+                <p>O agronegócio brasileiro utiliza inovações que aumentam a produtividade e reduzem o impacto ambiental</p>
             </div>
 
             <div class="tech-grid">
                 <div class="tech-image">
                     <img src="https://images.unsplash.com/photo-1761839257144-297ce252742e?w=800&q=80" alt="Tecnologia agrícola">
-                    <div class="tech-overlay">
-                        <p>Tecnologia de ponta a serviço da sustentabilidade</p>
-                    </div>
                 </div>
 
                 <div class="tech-cards">
                     <div class="tech-card">
-                        <div class="tech-icon">🛰️</div>
-                        <h3>Sensoriamento Remoto</h3>
+                        <h3>🛰️ Sensoriamento Remoto</h3>
                         <p>Drones e satélites monitoram as florestas em tempo real</p>
-                        <ul>
-                            <li>→ Detecção precoce de pragas</li>
-                            <li>→ Medição de crescimento</li>
-                            <li>→ Monitoramento ambiental</li>
-                        </ul>
                     </div>
-
                     <div class="tech-card">
-                        <div class="tech-icon">🖥️</div>
-                        <h3>Inteligência Artificial</h3>
+                        <h3>🖥️ Inteligência Artificial</h3>
                         <p>IA otimiza o manejo florestal e prevê condições ideais</p>
-                        <ul>
-                            <li>→ Análise preditiva</li>
-                            <li>→ Otimização de colheita</li>
-                            <li>→ Gestão inteligente</li>
-                        </ul>
                     </div>
-
                     <div class="tech-card">
-                        <div class="tech-icon">🔬</div>
-                        <h3>Melhoramento Genético</h3>
+                        <h3>🔬 Melhoramento Genético</h3>
                         <p>Desenvolvimento de árvores mais produtivas e resistentes</p>
-                        <ul>
-                            <li>→ Maior produtividade</li>
-                            <li>→ Resistência a pragas</li>
-                            <li>→ Adaptação climática</li>
-                        </ul>
                     </div>
-
                     <div class="tech-card">
-                        <div class="tech-icon">⚡</div>
-                        <h3>Automação</h3>
+                        <h3>⚡ Automação</h3>
                         <p>Máquinas autônomas e sistemas automatizados</p>
-                        <ul>
-                            <li>→ Plantio automatizado</li>
-                            <li>→ Colheita precisa</li>
-                            <li>→ Redução de custos</li>
-                        </ul>
                     </div>
                 </div>
             </div>
@@ -427,87 +310,57 @@
                 <div class="agro4-content">
                     <div>
                         <h3>Agricultura 4.0 na Silvicultura</h3>
-                        <p>A integração de tecnologias digitais transforma o manejo florestal, permitindo decisões mais precisas e sustentáveis.</p>
+                        <p>A integração de tecnologias digitais transforma o manejo florestal.</p>
                         <ul class="agro4-list">
-                            <li><span class="dot"></span> IoT para monitoramento em tempo real</li>
-                            <li><span class="dot"></span> Big Data para análise preditiva</li>
-                            <li><span class="dot"></span> Blockchain para rastreabilidade</li>
+                            <li>• IoT para monitoramento em tempo real</li>
+                            <li>• Big Data para análise preditiva</li>
+                            <li>• Blockchain para rastreabilidade</li>
                         </ul>
                     </div>
                     <div class="agro4-stats">
-                        <div class="agro4-stat">
-                            <div class="agro4-number">50%</div>
-                            <div class="agro4-label">Aumento de eficiência</div>
-                        </div>
-                        <div class="agro4-stat">
-                            <div class="agro4-number">30%</div>
-                            <div class="agro4-label">Redução de custos</div>
-                        </div>
-                        <div class="agro4-stat">
-                            <div class="agro4-number">40%</div>
-                            <div class="agro4-label">Menos recursos</div>
-                        </div>
-                        <div class="agro4-stat">
-                            <div class="agro4-number">100%</div>
-                            <div class="agro4-label">Rastreável</div>
-                        </div>
+                        <div><strong>50%</strong> <p>Aumento de eficiência</p></div>
+                        <div><strong>30%</strong> <p>Redução de custos</p></div>
+                        <div><strong>40%</strong> <p>Menos recursos</p></div>
+                        <div><strong>100%</strong> <p>Rastreável</p></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
             <div class="footer-grid">
                 <div>
-                    <div class="footer-logo">
-                        <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M12 2L12 22M12 2C10 4 8 6 8 9C8 12 10 13 12 13M12 2C14 4 16 6 16 9C16 12 14 13 12 13"/>
-                        </svg>
-                        <span>Engenharia da Floresta</span>
-                    </div>
-                    <p class="footer-desc">Futuro sustentável através do equilíbrio entre produção e preservação ambiental na silvicultura moderna.</p>
+                    <div class="footer-logo"><span>🌲 Engenharia da Floresta</span></div>
+                    <p class="footer-desc">Futuro sustentável através da silvicultura moderna.</p>
                 </div>
-
                 <div>
                     <h4>Temas</h4>
                     <ul>
                         <li>Silvicultura</li>
                         <li>Equilíbrio Ambiental</li>
-                        <li>Sustentabilidade</li>
-                        <li>Inovação</li>
                     </ul>
                 </div>
-
                 <div>
                     <h4>Recursos</h4>
                     <ul>
-                        <li>Material Educativo</li>
                         <li>Dados e Estatísticas</li>
                         <li>Boas Práticas</li>
-                        <li>Publicações</li>
                     </ul>
                 </div>
-
                 <div>
                     <h4>Contato</h4>
                     <ul class="footer-contact">
                         <li>✉️ contato@agroforte.org.br</li>
-                        <li>📞 (41) 3000-0000</li>
                         <li>📍 Brasil</li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <p>© 2026 Engenharia da Floresta. Todos os direitos reservados.</p>
-                <button onclick="scrollToTop()" class="btn-top">Voltar ao Topo ↑</button>
-            </div>
-
-            <div class="footer-message">
-                <p>🌲 Produzindo com responsabilidade, preservando para o futuro 🌲</p>
+                <p>© 2026 Engenharia da Floresta.</p>
+                <a href="#hero" class="btn-top">Voltar ao Topo ↑</a>
             </div>
         </div>
     </footer>
