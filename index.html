@@ -3,366 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Engenharia da Floresta - Futuro Sustentável</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Engenharia da Floresta - Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
-    <header class="header">
-        <div class="container header-content">
-            <div class="logo">
-                <span class="logo-text">🌲 Engenharia da Floresta</span>
-            </div>
-
-            <nav class="nav-desktop">
-                <a href="#hero">Início</a>
-                <a href="#silvicultura">Silvicultura</a>
-                <a href="#equilibrio">Equilíbrio</a>
-                <a href="#sustentabilidade">Sustentabilidade</a>
-                <a href="#inovacao">Inovação</a>
-            </nav>
-
-            <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menu">☰</button>
-
-            <nav id="mobile-menu" class="nav-mobile">
-                <a href="#hero">Início</a>
-                <a href="#silvicultura">Silvicultura</a>
-                <a href="#equilibrio">Equilíbrio</a>
-                <a href="#sustentabilidade">Sustentabilidade</a>
-                <a href="#inovacao">Inovação</a>
-            </nav>
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-tree"></i> Engenharia da Floresta
         </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#silvicultura">Silvicultura</a></li>
+                <li><a href="#conexao">Conexão Campo-Cidade</a></li>
+                <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <section id="hero" class="hero">
-        <div class="hero-bg">
-            <img src="https://images.unsplash.com/photo-1655071516490-1bd37e1e690e?w=1920&q=80" alt="Floresta sustentável">
-            <div class="hero-overlay"></div>
-        </div>
-        
+    <section id="inicio" class="hero">
         <div class="hero-content">
-            <h1 class="hero-title">Engenharia da Floresta</h1>
-            <h2 class="hero-subtitle">Futuro Sustentável</h2>
-            <p class="hero-text">O equilíbrio perfeito entre produção e meio ambiente através da silvicultura responsável</p>
-            
-            <div class="hero-badges">
-                <span class="badge">🌲 Silvicultura</span>
-                <span class="badge">⚖️ Equilíbrio</span>
-                <span class="badge">🌱 Preservação</span>
-                <span class="badge">📈 Produção</span>
-            </div>
-
-            <a href="#silvicultura" class="hero-btn">Descubra Mais ↓</a>
+            <h1>Agrinho 2026</h1>
+            <h2>Do Campo à Cidade: A Tecnologia que Brota da Floresta</h2>
+            <p>Descubra como a silvicultura moderna une educação, inovação e preservação ambiental para abastecer os centros urbanos de forma sustentável.</p>
+            <a href="#silvicultura" class="btn">Explorar Projeto</a>
         </div>
     </section>
 
-    <section id="silvicultura" class="silvicultura">
-        <div class="container">
-            <div class="section-header">
-                <h2>Silvicultura: O Futuro Sustentável</h2>
-                <p>A silvicultura moderna combina produção econômica com preservação ambiental, criando florestas plantadas que protegem as nativas</p>
+    <section id="silvicultura" class="content-section">
+        <h2>O que é Silvicultura?</h2>
+        <div class="grid-2">
+            <div class="text-box">
+                <p>A <strong>silvicultura</strong> é a ciência que estuda a exploração e a manutenção das florestas. Na engenharia florestal moderna, ela vai muito além do plantio de árvores: trata-se do manejo inteligente que garante matéria-prima para a sociedade sem destruir as florestas nativas.</p>
+                <p>Ao cultivar florestas plantadas (como eucalipto e pinus), reduzimos a pressão sobre as matas nativas, sequestramos carbono da atmosfera e geramos produtos essenciais para o dia a dia na cidade.</p>
             </div>
-
-            <div class="content-grid">
-                <div class="image-box">
-                    <img src="https://images.unsplash.com/photo-1641941672934-9e33a79ec482?w=800&q=80" alt="Floresta sustentável">
-                </div>
-                <div class="text-content">
-                    <h3>O que é Silvicultura?</h3>
-                    <p>A silvicultura é a ciência dedicada ao cultivo e manejo de florestas plantadas. Ao contrário do desmatamento, ela promove o plantio de espécies como eucalipto e pinus em áreas específicas, garantindo a produção de madeira sem prejudicar as florestas nativas.</p>
-                    <p>No Brasil, as florestas plantadas ocupam apenas 1% do território nacional, mas são responsáveis por 91% da madeira produzida para fins industriais, protegendo nossas florestas naturais.</p>
-                    <div class="highlight-box">
-                        <p>💡 Cada hectare de floresta plantada preserva 10 hectares de floresta nativa</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="cards-grid">
-                <div class="card">
-                    <div class="card-icon">🌲</div>
-                    <h4>Reflorestamento</h4>
-                    <p>Plantio planejado de árvores para recuperação de áreas degradadas e produção sustentável de madeira.</p>
-                    <div class="card-stats">1.2 milhões de hectares reflorestados</div>
-                </div>
-                <div class="card">
-                    <div class="card-icon">🍃</div>
-                    <h4>Captura de CO₂</h4>
-                    <p>As florestas plantadas absorvem CO₂ da atmosfera, contribuindo para o combate às mudanças climáticas.</p>
-                    <div class="card-stats">200 toneladas de CO₂/hectare</div>
-                </div>
-                <div class="card">
-                    <div class="card-icon">📈</div>
-                    <h4>Economia Sustentável</h4>
-                    <p>Geração de empregos e renda no campo através da produção florestal responsável.</p>
-                    <div class="card-stats">3.8 milhões de empregos gerados</div>
-                </div>
-                <div class="card">
-                    <div class="card-icon">♻️</div>
-                    <h4>Produção Renovável</h4>
-                    <p>Cultivo de florestas para matéria-prima renovável, substituindo recursos não renováveis.</p>
-                    <div class="card-stats">100% renovável</div>
-                </div>
+            <div class="card-destaque">
+                <h3><i class="fa-solid fa-seedling"></i> Silvicultura é Inovação</h3>
+                <p>Drones, sensores e melhoramento genético hoje ajudam a monitorar o crescimento das árvores e a combater pragas de forma biológica e precisa.</p>
             </div>
         </div>
     </section>
 
-    <section id="equilibrio" class="equilibrio">
-        <div class="container">
-            <div class="section-header">
-                <h2>Equilíbrio: Produção e Meio Ambiente</h2>
-                <p>A silvicultura moderna prova que é possível produzir com responsabilidade, garantindo o crescimento econômico sem comprometer os recursos naturais</p>
+    <section id="conexao" class="content-section bg-light">
+        <h2>A Conexão Campo-Cidade</h2>
+        <p class="center-text">Você já parou para pensar em quantos produtos da floresta estão ao seu redor no ambiente urbano?</p>
+        
+        <div class="grid-3">
+            <div class="card clickable-card" data-info="Papel, papelão, livros e embalagens biodegradáveis que substituem o plástico nas cidades vêm do manejo florestal.">
+                <i class="fa-solid fa-book-open"></i>
+                <h3>Educação & Cultura</h3>
+                <p>Clique para saber mais</p>
             </div>
-
-            <div class="content-grid">
-                <div class="image-container">
-                    <div class="image-box">
-                        <img src="https://images.unsplash.com/photo-1759674432525-75179744369c?w=800&q=80" alt="Equilíbrio natureza e produção">
-                    </div>
-                    <div class="float-badge">
-                        <p>🏠 O equilíbrio perfeito entre desenvolvimento e conservação</p>
-                    </div>
-                </div>
-
-                <div class="info-boxes">
-                    <div class="info-box green">
-                        <h3>🌲 Produção Sustentável</h3>
-                        <ul class="check-list">
-                            <li>✓ Florestas plantadas fornecem 91% da madeira industrial do Brasil</li>
-                            <li>✓ Ciclo sustentável de plantio, crescimento e colheita</li>
-                            <li>✓ Geração de empregos e desenvolvimento regional</li>
-                            <li>✓ Matéria-prima renovável para diversos setores</li>
-                        </ul>
-                    </div>
-                    <div class="info-box blue">
-                        <h3>🍃 Preservação Ambiental</h3>
-                        <ul class="check-list">
-                            <li>✓ Proteção de áreas nativas e biodiversidade</li>
-                            <li>✓ Captura e armazenamento de carbono da atmosfera</li>
-                            <li>✓ Conservação de nascentes e recursos hídricos</li>
-                            <li>✓ Recuperação de áreas degradadas</li>
-                        </ul>
-                    </div>
-                </div>
+            <div class="card clickable-card" data-info="A madeira engenheirada da silvicultura é a base da nova arquitetura urbana sustentável, substituindo o aço e o concreto.">
+                <i class="fa-solid fa-building"></i>
+                <h3>Construção Verde</h3>
+                <p>Clique para saber mais</p>
             </div>
-
-            <div class="mosaico-box">
-                <div class="mosaico-header">
-                    <h3>O Modelo de Mosaico Florestal</h3>
-                    <p>A integração inteligente entre florestas plantadas e áreas de conservação cria um ecossistema equilibrado e produtivo</p>
-                </div>
-                <div class="mosaico-grid">
-                    <div class="mosaico-card">
-                        <div class="mosaico-emoji">🌲</div>
-                        <h4>40%</h4>
-                        <p>Área de Preservação Permanente e Reserva Legal</p>
-                    </div>
-                    <div class="mosaico-card">
-                        <div class="mosaico-emoji">🌳</div>
-                        <h4>60%</h4>
-                        <p>Florestas Plantadas para Produção</p>
-                    </div>
-                    <div class="mosaico-card">
-                        <div class="mosaico-emoji">🦋</div>
-                        <h4>100%</h4>
-                        <p>Biodiversidade Protegida e Monitorada</p>
-                    </div>
-                </div>
+            <div class="card clickable-card" data-info="Tecidos (como a viscose), cosméticos, remédios e até componentes de telas de celular usam celulose.">
+                <i class="fa-solid fa-flask-vial"></i>
+                <h3>Tecnologia e Cuidado</h3>
+                <p>Clique para saber mais</p>
             </div>
+        </div>
 
-            <div class="benefits-grid">
-                <div class="benefit-box orange">
-                    <h4>📊 Benefícios Econômicos</h4>
-                    <div class="stat-item"><strong>R$ 97 bilhões</strong> <p>Contribuição anual para o PIB</p></div>
-                    <div class="stat-item"><strong>3,8 milhões</strong> <p>Empregos diretos e indiretos</p></div>
-                    <div class="stat-item"><strong>9,9 milhões de hectares</strong> <p>Área de florestas plantadas</p></div>
-                </div>
-                <div class="benefit-box green">
-                    <h4>🌱 Benefícios Ambientais</h4>
-                    <div class="stat-item"><strong>1,7 bilhão de toneladas</strong> <p>CO₂ equivalente estocado</p></div>
-                    <div class="stat-item"><strong>6,9 milhões de hectares</strong> <p>Áreas de conservação preservadas</p></div>
-                    <div class="stat-item"><strong>Zero</strong> <p>Desmatamento de florestas nativas</p></div>
-                </div>
+        <div id="info-panel" class="info-panel hidden">
+            <p id="info-text"></p>
+        </div>
+    </section>
+
+    <section id="sustentabilidade" class="content-section">
+        <h2>Preservar para Evoluir</h2>
+        <div class="stats-container">
+            <div class="stat-box">
+                <h3 class="counter" data-target="100">0</h3>
+                <p>% Madeira Certificada</p>
+            </div>
+            <div class="stat-box">
+                <h3 class="counter" data-target="4.5">0</h3>
+                <p>Milhões de Toneladas de CO₂ Sequestradas</p>
+            </div>
+            <div class="stat-box">
+                <h3 class="counter" data-target="2026">0</h3>
+                <p>Ano do Futuro Sustentável</p>
             </div>
         </div>
     </section>
 
-    <section id="sustentabilidade" class="sustentabilidade">
-        <div class="container">
-            <div class="section-header white">
-                <h2>Sustentabilidade em Ação</h2>
-                <p>O agronegócio moderno adota práticas sustentáveis que garantem a produção sem comprometer o meio ambiente</p>
-            </div>
-
-            <div class="praticas-grid">
-                <div class="pratica-card" onclick="selectPratica(0)">
-                    <div class="pratica-header">
-                        <div class="pratica-icon blue">💧</div>
-                        <div>
-                            <h3>Gestão da Água</h3>
-                            <p>Sistemas de irrigação eficientes e proteção de nascentes</p>
-                        </div>
-                    </div>
-                    <div class="pratica-details" id="pratica-0">
-                        <ul>
-                            <li>✓ Redução de 30% no consumo de água</li>
-                            <li>✓ Proteção de bacias hidrográficas</li>
-                            <li>✓ Recirculação de água nos processos</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="pratica-card" onclick="selectPratica(1)">
-                    <div class="pratica-header">
-                        <div class="pratica-icon green">🌬️</div>
-                        <div>
-                            <h3>Qualidade do Ar</h3>
-                            <p>Captura de CO₂ e produção de oxigênio</p>
-                        </div>
-                    </div>
-                    <div class="pratica-details" id="pratica-1">
-                        <ul>
-                            <li>✓ Absorção de milhões de toneladas de CO₂</li>
-                            <li>✓ Produção contínua de oxigênio</li>
-                            <li>✓ Redução de emissões no processo</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="pratica-card" onclick="selectPratica(2)">
-                    <div class="pratica-header">
-                        <div class="pratica-icon yellow">☀️</div>
-                        <div>
-                            <h3>Energia Renovável</h3>
-                            <p>Uso de biomassa florestal e energia solar</p>
-                        </div>
-                    </div>
-                    <div class="pratica-details" id="pratica-2">
-                        <ul>
-                            <li>✓ Autossuficiência energética</li>
-                            <li>✓ Geração de energia limpa</li>
-                            <li>✓ Redução da pegada de carbono</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="pratica-card" onclick="selectPratica(3)">
-                    <div class="pratica-header">
-                        <div class="pratica-icon emerald">🛡️</div>
-                        <div>
-                            <h3>Biodiversidade</h3>
-                            <p>Preservação de áreas nativas e corredores ecológicos</p>
-                        </div>
-                    </div>
-                    <div class="pratica-details" id="pratica-3">
-                        <ul>
-                            <li>✓ Manutenção de áreas de preservação</li>
-                            <li>✓ Proteção de espécies nativas</li>
-                            <li>✓ Monitoramento da fauna e flora</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <div class="commitment-box">
-                <h3>Compromisso com o Futuro</h3>
-                <div class="commitment-stats">
-                    <div><div class="big-stat">91%</div><p>madeira de florestas plantadas</p></div>
-                    <div><div class="big-stat">40%</div><p>áreas de preservação permanente</p></div>
-                    <div><div class="big-stat">Zero</div><p>desmatamento de florestas nativas</p></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="inovacao" class="inovacao">
-        <div class="container">
-            <div class="section-header">
-                <h2>Inovação e Tecnologia</h2>
-                <p>O agronegócio brasileiro utiliza inovações que aumentam a produtividade e reduzem o impacto ambiental</p>
-            </div>
-
-            <div class="tech-grid">
-                <div class="tech-image">
-                    <img src="https://images.unsplash.com/photo-1761839257144-297ce252742e?w=800&q=80" alt="Tecnologia agrícola">
-                </div>
-
-                <div class="tech-cards">
-                    <div class="tech-card">
-                        <h3>🛰️ Sensoriamento Remoto</h3>
-                        <p>Drones e satélites monitoram as florestas em tempo real</p>
-                    </div>
-                    <div class="tech-card">
-                        <h3>🖥️ Inteligência Artificial</h3>
-                        <p>IA otimiza o manejo florestal e prevê condições ideais</p>
-                    </div>
-                    <div class="tech-card">
-                        <h3>🔬 Melhoramento Genético</h3>
-                        <p>Desenvolvimento de árvores mais produtivas e resistentes</p>
-                    </div>
-                    <div class="tech-card">
-                        <h3>⚡ Automação</h3>
-                        <p>Máquinas autônomas e sistemas automatizados</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="agro4-box">
-                <div class="agro4-content">
-                    <div>
-                        <h3>Agricultura 4.0 na Silvicultura</h3>
-                        <p>A integração de tecnologias digitais transforma o manejo florestal.</p>
-                        <ul class="agro4-list">
-                            <li>• IoT para monitoramento em tempo real</li>
-                            <li>• Big Data para análise preditiva</li>
-                            <li>• Blockchain para rastreabilidade</li>
-                        </ul>
-                    </div>
-                    <div class="agro4-stats">
-                        <div><strong>50%</strong> <p>Aumento de eficiência</p></div>
-                        <div><strong>30%</strong> <p>Redução de custos</p></div>
-                        <div><strong>40%</strong> <p>Menos recursos</p></div>
-                        <div><strong>100%</strong> <p>Rastreável</p></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div>
-                    <div class="footer-logo"><span>🌲 Engenharia da Floresta</span></div>
-                    <p class="footer-desc">Futuro sustentável através da silvicultura moderna.</p>
-                </div>
-                <div>
-                    <h4>Temas</h4>
-                    <ul>
-                        <li>Silvicultura</li>
-                        <li>Equilíbrio Ambiental</li>
-                    </ul>
-                </div>
-                <div>
-                    <h4>Recursos</h4>
-                    <ul>
-                        <li>Dados e Estatísticas</li>
-                        <li>Boas Práticas</li>
-                    </ul>
-                </div>
-                <div>
-                    <h4>Contato</h4>
-                    <ul class="footer-contact">
-                        <li>✉️ contato@agroforte.org.br</li>
-                        <li>📍 Brasil</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>© 2026 Engenharia da Floresta.</p>
-                <a href="#hero" class="btn-top">Voltar ao Topo ↑</a>
-            </div>
-        </div>
+    <footer>
+        <p>&copy; 2026 Engenharia da Floresta - Projeto Agrinho. Desenvolvido com foco no futuro sustentável.</p>
     </footer>
 
     <script src="script.js"></script>
